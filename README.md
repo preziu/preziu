@@ -1,4 +1,4 @@
-# Przemysław Ferkaluk
+# Przemek Ferkaluk
 
 IT Operations & Technical Support Manager at Bethink, a Polish edtech company.
 I lead a small IT team and still work hands-on: the service desk on Jira Service
